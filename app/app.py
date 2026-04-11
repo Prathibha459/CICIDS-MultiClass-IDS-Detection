@@ -51,10 +51,11 @@ h1 { color: #e2e8f0; text-align: center; }
 
 # ---------------- LOAD MODEL ----------------
 try:
-    model = joblib.load("../models/final_model.pkl")
-    scaler = joblib.load("../models/scaler.pkl")
-    label_encoder = joblib.load("../models/label_encoder.pkl")
-    selected_features = joblib.load("../models/selected_features.pkl")
+    model = joblib.load("models/final_model.pkl")
+    scaler = joblib.load("models/final_scaler.pkl")
+    label_encoder = joblib.load("models/final_label_encoder.pkl")
+    selected_features = joblib.load("models/selected_features.pkl")
+
 except:
     st.error("Model files not found. Train model first.")
     st.stop()
